@@ -45,8 +45,6 @@ Projet pédagogique
 
 ## Perspectives d'amélioration
 
-Ce portfolio sera enrichi progressivement avec de nouveaux projets pratiques en Python, en analyse de données et en intelligence artificielle.## Perspectives d'amélioration
-
 Ce portfolio sera enrichi progressivement avec de nouveaux projets pratiques en Python, en analyse de données et en intelligence artificielle.
 
 Mon objectif est de renforcer mes compétences techniques à travers des applications concrètes et une meilleure maîtrise des outils de développement.
