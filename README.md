@@ -3,40 +3,36 @@
 
 ## Présentation
 
-Bienvenue dans mon dépôt GitHub consacré aux fondamentaux du langage Python.
+Bienvenue dans mon portfolio consacré à l'apprentissage du langage Python.
 
-Ce projet est réalisé dans le cadre de ma formation en Data Science et Intelligence Artificielle. Il regroupe mes travaux pratiques, mes exercices et les connaissances acquises progressivement en programmation Python.
+Ce dépôt présente mes travaux pratiques et mes exercices notés réalisés dans le cadre de ma formation en Data Science et Intelligence Artificielle. Il met en évidence ma progression dans la programmation et la résolution de problèmes concrets avec Python.
 
 ## Contenu du dépôt
 
-### Chapitre 1 : Introduction à Python
-- Découverte de Python.
-- Premier programme.
-- Utilisation de Google Colab.
+### 1. Calculatrice de frais Mobile Money
+Développement d'un programme Python permettant de calculer les frais liés aux transactions Mobile Money.
 
-### Chapitre 2 : Variables et types de données
-- Déclaration des variables.
-- Types de données.
-- Opérations et manipulations de données.
+### 2. Analyse des ventes d'une boutique à Madina
+Réalisation d'un exercice d'analyse des ventes d'une boutique afin d'exploiter des données commerciales et d'en tirer des informations utiles.
 
-### Chapitre 3 : Structures de contrôle
-- Conditions : if, elif, else.
-- Boucles : for et while.
-- Manipulation des listes et des dictionnaires.
+### 3. Registre d'une coopérative agricole
+Développement d'un programme de gestion et d'organisation des informations d'une coopérative agricole.
 
 ## Environnement de travail
 
 - **Langage :** Python 3
 - **Éditeur :** Visual Studio Code
-- **Notebook :** Google Colab / Jupyter Notebook
+- **Environnement Notebook :** Google Colab
 - **Gestion de versions :** Git et GitHub
+- **Format :** Jupyter Notebook (.ipynb)
 
 ## Objectifs d'apprentissage
 
-- Maîtriser les bases de la programmation Python.
-- Développer une logique de programmation.
-- Écrire un code lisible et organisé.
-- Préparer les bases nécessaires à l'analyse de données et au Machine Learning.
+- Maîtriser les fondamentaux de Python.
+- Développer la logique de programmation.
+- Résoudre des problèmes pratiques avec Python.
+- Apprendre à organiser et documenter son code.
+- Construire des bases solides en Data Science et Intelligence Artificielle.
 
 ## Auteur
 
@@ -45,4 +41,4 @@ Ce projet est réalisé dans le cadre de ma formation en Data Science et Intelli
 Étudiant en Data Science et Intelligence Artificielle.
 
 ---
-*Projet pédagogique – Python Fondamentaux*
+Projet pédagogique – Python Fondamentaux.
